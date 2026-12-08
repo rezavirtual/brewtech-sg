@@ -1,7 +1,7 @@
 {
-  "lastAudit": "2026-12-07T08:47:43.914Z",
+  "lastAudit": "2026-12-08T11:09:56.514Z",
   "total": 17,
-  "inStock": 12,
-  "outOfStock": 5,
-  "healedWithSmartFallback": 5
+  "inStock": 17,
+  "outOfStock": 0,
+  "healedWithSmartFallback": 0
 }
