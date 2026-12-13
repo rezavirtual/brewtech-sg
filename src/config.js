@@ -69,8 +69,8 @@ export const CONFIG = {
   },
   categories: [
     { slug: 'espresso-machines', name: 'Espresso Machines', icon: '☕', desc: 'Slim 15-20 bar semi-automatic and multi-capsule machines for HDB countertops.' },
-    { slug: 'burr-grinders', name: 'Precision Burr Grinders', icon: '⚙️', desc: 'Conical steel burr grinders delivering uniform particle size for café-grade crema.' },
-    { slug: 'kettles-scales', name: 'Smart Kettles & Scales', icon: '⚖️', desc: 'Variable PID gooseneck kettles and 0.1g digital scales with auto-brew timers.' },
-    { slug: 'barista-accessories', name: 'Barista Accessories', icon: '✨', desc: 'Bottomless portafilters, calibrated tampers, milk frothers, and puck screens.' }
+    { slug: 'precision-grinders', name: 'Precision Burr Grinders', icon: '⚙️', desc: 'Conical steel burr grinders delivering uniform particle size for café-grade crema.' },
+    { slug: 'pour-over-kettles', name: 'Smart Kettles & Drippers', icon: '⚖️', desc: 'Variable PID gooseneck kettles and precision pour-over coffee drippers.' },
+    { slug: 'accessories-tools', name: 'Barista Accessories', icon: '✨', desc: 'Bottomless portafilters, calibrated tampers, milk frothers, and puck screens.' }
   ]
 };

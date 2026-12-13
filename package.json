@@ -1,7 +1,7 @@
 {
-  "name": "pettech-sg-affiliate-aggregator",
+  "name": "brewtech-sg-affiliate-aggregator",
   "version": "1.0.0",
-  "description": "Autonomous Amazon.sg Pet Tech Gadgets Affiliate Content Aggregator & Monitoring Dashboard",
+  "description": "Autonomous Amazon.sg Home Barista & Specialty Coffee Tech Affiliate Content Aggregator & Monitoring Dashboard",
   "main": "scripts/run-aggregator.js",
   "type": "module",
   "scripts": {
@@ -13,7 +13,8 @@
   "keywords": [
     "amazon-associates",
     "amazon-sg",
-    "pet-tech",
+    "coffee-tech",
+    "espresso-machines",
     "singapore",
     "gemini-api",
     "affiliate-marketing",

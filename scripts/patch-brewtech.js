@@ -147,7 +147,7 @@ content = content.replace(
     "@context": "https://schema.org",
     "@type": "WebSite",
     "name": "BrewTech SG",
-    "url": "https://brewtech-sg.netlify.app",
+    "url": "https://brew.auraequip.com",
     "description": "Singapore's Premier Home Barista & Specialty Coffee Tech Authority"`
 );
 
@@ -166,10 +166,10 @@ const newGuides = `  getSeoGuidesData(products) {
       {
         slug: 'compact-espresso-machine-singapore-kitchen-guide',
         seoTitle: 'Best Compact Espresso Machines for Small Singapore Kitchens & HDB Countertops (2026)',
-        summary: 'Breville Bambino vs De\\'Longhi Dedica: How to pull caf�-quality double shots in under 3 seconds without sacrificing limited Singapore kitchen prep counter space.',
+        summary: 'Breville Bambino vs De\\'Longhi Dedica: How to pull cafï¿½-quality double shots in under 3 seconds without sacrificing limited Singapore kitchen prep counter space.',
         heroProduct: products.find(p => p.asin === 'B0H1SGCMNG') || products[0],
         content: \`
-          <p>With Singapore commercial caf� flat whites and oat lattes easily commanding S$7.50 to S$9.00 a cup, building a home espresso station pays for itself within three to four months. However, the primary constraint in modern Singapore BTO flats and condominiums is limited kitchen countertop depth.</p>
+          <p>With Singapore commercial cafï¿½ flat whites and oat lattes easily commanding S$7.50 to S$9.00 a cup, building a home espresso station pays for itself within three to four months. However, the primary constraint in modern Singapore BTO flats and condominiums is limited kitchen countertop depth.</p>
           <p>Traditional E61 commercial dual-boiler machines weigh 30kg and require 40cm of counter clearance. Modern ultra-compact thermo-coil machines like the Breville Bambino and De\\'Longhi Dedica measure under 15cm wide, feature instant 3-second PID thermal heat-up, and deliver 9 to 15 bars of regulated pressure for rich, velvety crema.</p>
           <h3>What to Look for in a Compact Singapore Espresso Machine</h3>
           <ul>
@@ -198,11 +198,11 @@ const newGuides = `  getSeoGuidesData(products) {
       {
         slug: 'smart-gooseneck-kettle-precision-scale-singapore-pourover',
         seoTitle: 'The Precision Pour-Over Setup: PID Temperature Kettles & 0.1g Smart Scales in Singapore',
-        summary: 'Dialing in specialty Geisha and light-roast Ethiopian origins with �1�C PID temperature stability and auto-timing Bluetooth coffee scales for the ultimate morning brew.',
+        summary: 'Dialing in specialty Geisha and light-roast Ethiopian origins with ï¿½1ï¿½C PID temperature stability and auto-timing Bluetooth coffee scales for the ultimate morning brew.',
         heroProduct: products.find(p => p.asin === 'B0CXQCV646') || products[8],
         content: \`
-          <p>Specialty pour-over coffee requires absolute repeatability across three core variables: brew water temperature, water-to-coffee ratio, and flow rate. Boiling tap water at 100�C scorches delicate light-roast notes, extracting bitter tannins.</p>
-          <p>Smart variable-temperature gooseneck kettles maintain water exactly between 90�C and 94�C with �1�C PID precision. Paired with a 0.1g high-precision digital scale with built-in auto-timer, you can execute flawless 4:6 extraction methods and V60 brews with effortless consistency.</p>
+          <p>Specialty pour-over coffee requires absolute repeatability across three core variables: brew water temperature, water-to-coffee ratio, and flow rate. Boiling tap water at 100ï¿½C scorches delicate light-roast notes, extracting bitter tannins.</p>
+          <p>Smart variable-temperature gooseneck kettles maintain water exactly between 90ï¿½C and 94ï¿½C with ï¿½1ï¿½C PID precision. Paired with a 0.1g high-precision digital scale with built-in auto-timer, you can execute flawless 4:6 extraction methods and V60 brews with effortless consistency.</p>
           <h3>Essential Pour-Over Gear Checklist</h3>
           <ul>
             <li><strong>Counterbalanced Ergonomic Gooseneck:</strong> Allows steady 3ml/sec vertical laminar water flow without hand fatigue.</li>

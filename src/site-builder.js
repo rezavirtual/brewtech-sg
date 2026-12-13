@@ -47,6 +47,16 @@ export class SiteBuilder {
     // 3. Output High-End Modern Stylesheet
     this.writeStylesheet();
 
+    // 3.5. Clean stale product, category, and guide pages before generating current ones
+    const validProductFiles = new Set(productsWithReviews.map(p => `${p.slug}.html`));
+    if (fs.existsSync(this.productsDir)) {
+      fs.readdirSync(this.productsDir).forEach(f => {
+        if (f.endsWith('.html') && !validProductFiles.has(f)) {
+          fs.unlinkSync(path.join(this.productsDir, f));
+        }
+      });
+    }
+
     // 4. Generate Individual Product Review Pages
     for (const item of productsWithReviews) {
       const html = this.renderProductPage(item, productsWithReviews);
@@ -55,6 +65,14 @@ export class SiteBuilder {
 
     // 5. Generate Category Pages
     const categories = [...new Set(productsWithReviews.map(p => p.categorySlug))];
+    const validCategoryFiles = new Set(categories.map(c => `${c}.html`));
+    if (fs.existsSync(this.categoryDir)) {
+      fs.readdirSync(this.categoryDir).forEach(f => {
+        if (f.endsWith('.html') && !validCategoryFiles.has(f)) {
+          fs.unlinkSync(path.join(this.categoryDir, f));
+        }
+      });
+    }
     for (const catSlug of categories) {
       const catProducts = productsWithReviews.filter(p => p.categorySlug === catSlug);
       const html = this.renderCategoryPage(catSlug, catProducts, productsWithReviews);
@@ -63,6 +81,14 @@ export class SiteBuilder {
 
     // 5.5. Generate Singapore SEO Buyer Guides
     const guides = this.getSeoGuidesData(productsWithReviews);
+    const validGuideFiles = new Set(guides.map(g => `${g.slug}.html`));
+    if (fs.existsSync(this.guidesDir)) {
+      fs.readdirSync(this.guidesDir).forEach(f => {
+        if (f.endsWith('.html') && !validGuideFiles.has(f)) {
+          fs.unlinkSync(path.join(this.guidesDir, f));
+        }
+      });
+    }
     for (const guide of guides) {
       const html = this.renderGuidePage(guide, productsWithReviews);
       fs.writeFileSync(path.join(this.guidesDir, `${guide.slug}.html`), html, 'utf-8');
@@ -90,7 +116,7 @@ export class SiteBuilder {
         execSync(`powershell -ExecutionPolicy Bypass -File "${scriptPath}"`, { stdio: 'ignore' });
         console.log(`\x1b[32m✔ Automated deploy package synced: brewtech-dist.zip (POSIX forward slashes enforced)\x1b[0m`);
 
-        if (process.env.NETLIFY_AUTH_TOKEN) {
+        if (process.env.NETLIFY_AUTH_TOKEN && process.env.DEPLOY_ON_BUILD === 'true') {
           try {
             const { deployToNetlify } = await import('../scripts/deploy-to-netlify.js');
             await deployToNetlify();
@@ -844,9 +870,9 @@ footer.ergo-footer {
         <a href="#productGrid" class="nav-link">Top Hardware</a>
         <a href="#guides" class="nav-link">Singapore Guides</a>
         <a href="./category/espresso-machines.html" class="nav-link">Espresso Machines</a>
-        <a href="./category/burr-grinders.html" class="nav-link">Precision Burr Grinders</a>
-        <a href="./category/kettles-scales.html" class="nav-link">Smart Kettles & Scales</a>
-        <a href="./category/barista-accessories.html" class="nav-link">Barista Accessories</a>
+        <a href="./category/precision-grinders.html" class="nav-link">Precision Burr Grinders</a>
+        <a href="./category/pour-over-kettles.html" class="nav-link">Smart Kettles & Drippers</a>
+        <a href="./category/accessories-tools.html" class="nav-link">Barista Accessories</a>
       </nav>
     </div>
   </header>
@@ -871,9 +897,9 @@ footer.ergo-footer {
         <div class="segmented-dock">
           <button class="segment-btn active" onclick="filterCategory('all', this)">All Hardware (${products.length})</button>
           <button class="segment-btn" onclick="filterCategory('espresso-machines', this)">Espresso Machines</button>
-          <button class="segment-btn" onclick="filterCategory('burr-grinders', this)">Precision Burr Grinders</button>
-          <button class="segment-btn" onclick="filterCategory('kettles-scales', this)">Smart Kettles & Scales</button>
-          <button class="segment-btn" onclick="filterCategory('barista-accessories', this)">Barista Accessories</button>
+          <button class="segment-btn" onclick="filterCategory('precision-grinders', this)">Precision Burr Grinders</button>
+          <button class="segment-btn" onclick="filterCategory('pour-over-kettles', this)">Smart Kettles & Drippers</button>
+          <button class="segment-btn" onclick="filterCategory('accessories-tools', this)">Barista Accessories</button>
         </div>
       </div>
 
@@ -946,7 +972,7 @@ footer.ergo-footer {
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>${product.title} — Singapore Price & Ergonomic Review (2026)</title>
+  <title>${product.title} — Singapore Price & Barista Review (2026)</title>
   <meta name="description" content="${product.rawDescription}">
   <link rel="stylesheet" href="../assets/styles.css?v=20261104_v4">
 </head>
@@ -954,7 +980,7 @@ footer.ergo-footer {
   <header class="ergo-header">
     <div class="container ergo-nav">
       <a href="../index.html" class="brand-mark">
-        <div class="brand-logo-icon">G</div>
+        <div class="brand-logo-icon">☕</div>
         <span>BrewTech SG</span>
       </a>
       <nav class="nav-menu">
@@ -994,6 +1020,17 @@ footer.ergo-footer {
         <h3 style="font-size: 1.3rem; font-weight: 700; margin-bottom: 14px; color: var(--ergo-text-primary);">
           Singapore Technical & Countertop Specifications
         </h3>
+        ${typeof product.singaporeSpecs === 'string' ? `
+        <table class="spec-table">
+          <tbody>
+            <tr><td>Singapore Compatibility</td><td>${product.singaporeSpecs}</td></tr>
+            <tr><td>ASIN</td><td>${product.asin}</td></tr>
+            <tr><td>Brand</td><td>${product.brand}</td></tr>
+            <tr><td>Category</td><td>${product.category}</td></tr>
+            <tr><td>Fulfillment</td><td>Amazon.sg Prime</td></tr>
+          </tbody>
+        </table>
+        ` : `
         <table class="spec-table">
           <tbody>
             ${Object.entries(product.singaporeSpecs || {}).map(([key, val]) => `
@@ -1004,6 +1041,7 @@ footer.ergo-footer {
             `).join('')}
           </tbody>
         </table>
+        `}
       </div>
 
       <aside>
@@ -1065,14 +1103,14 @@ footer.ergo-footer {
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>${catName} Singapore — Best Ergonomics & Prices (2026)</title>
+  <title>${catName} Singapore — Best Coffee Tech & Prices (2026)</title>
   <link rel="stylesheet" href="../assets/styles.css?v=20261104_v4">
 </head>
 <body>
   <header class="ergo-header">
     <div class="container ergo-nav">
       <a href="../index.html" class="brand-mark">
-        <div class="brand-logo-icon">G</div>
+        <div class="brand-logo-icon">☕</div>
         <span>BrewTech SG</span>
       </a>
       <nav class="nav-menu">
@@ -1104,10 +1142,10 @@ footer.ergo-footer {
       {
         slug: 'compact-espresso-machine-singapore-kitchen-guide',
         seoTitle: 'Best Compact Espresso Machines for Small Singapore Kitchens & HDB Countertops (2026)',
-        summary: 'Breville Bambino vs De\'Longhi Dedica: How to pull caf�-quality double shots in under 3 seconds without sacrificing limited Singapore kitchen prep counter space.',
+        summary: 'Breville Bambino vs De\'Longhi Dedica: How to pull café-quality double shots in under 3 seconds without sacrificing limited Singapore kitchen prep counter space.',
         heroProduct: products.find(p => p.asin === 'B0H1SGCMNG') || products[0],
         content: `
-          <p>With Singapore commercial caf� flat whites and oat lattes easily commanding S$7.50 to S$9.00 a cup, building a home espresso station pays for itself within three to four months. However, the primary constraint in modern Singapore BTO flats and condominiums is limited kitchen countertop depth.</p>
+          <p>With Singapore commercial café flat whites and oat lattes easily commanding S$7.50 to S$9.00 a cup, building a home espresso station pays for itself within three to four months. However, the primary constraint in modern Singapore BTO flats and condominiums is limited kitchen countertop depth.</p>
           <p>Traditional E61 commercial dual-boiler machines weigh 30kg and require 40cm of counter clearance. Modern ultra-compact thermo-coil machines like the Breville Bambino and De\'Longhi Dedica measure under 15cm wide, feature instant 3-second PID thermal heat-up, and deliver 9 to 15 bars of regulated pressure for rich, velvety crema.</p>
           <h3>What to Look for in a Compact Singapore Espresso Machine</h3>
           <ul>
@@ -1121,7 +1159,7 @@ footer.ergo-footer {
         slug: 'conical-burr-grinder-espresso-dialing-singapore',
         seoTitle: 'Why Pre-Ground Coffee Ruins Your Espresso: Conical Burr Grinder Dialing Guide for Singapore',
         summary: 'How Singapore\'s high 85% humidity causes pre-ground coffee to absorb atmospheric moisture and channel. Why low-retention 40mm conical burrs are essential for consistent espresso crema.',
-        heroProduct: products.find(p => p.asin === 'B0CR8245D9') || products[4],
+        heroProduct: products.find(p => p.asin === 'B0FPMBPVF1') || products.find(p => p.categorySlug === 'precision-grinders' && p.inStock !== false) || products[0],
         content: `
           <p>In Singapore\'s humid tropical atmosphere (80%+ RH), finely ground specialty coffee oxidizes and absorbs atmospheric moisture within 15 minutes of opening a bag. Damp grounds clump irregularly in the portafilter basket, causing high-pressure water channeling that yields sour, under-extracted espresso shots.</p>
           <p>Investing in a dedicated conical or flat burr electric grinder transforms your morning cup. Heavy stainless steel 40mm burrs slice beans uniformly with minimal heat generation, allowing precision micro-step adjustment to dial in medium-roast Colombian and Ethiopian beans to within half a second of target brew time.</p>
@@ -1136,11 +1174,11 @@ footer.ergo-footer {
       {
         slug: 'smart-gooseneck-kettle-precision-scale-singapore-pourover',
         seoTitle: 'The Precision Pour-Over Setup: PID Temperature Kettles & 0.1g Smart Scales in Singapore',
-        summary: 'Dialing in specialty Geisha and light-roast Ethiopian origins with �1�C PID temperature stability and auto-timing Bluetooth coffee scales for the ultimate morning brew.',
-        heroProduct: products.find(p => p.asin === 'B0CXQCV646') || products[8],
+        summary: 'Dialing in specialty Geisha and light-roast Ethiopian origins with ±1°C PID temperature stability and auto-timing Bluetooth coffee scales for the ultimate morning brew.',
+        heroProduct: products.find(p => p.asin === 'B07C9GG9XH') || products.find(p => p.categorySlug === 'pour-over-kettles' && p.inStock !== false) || products[0],
         content: `
-          <p>Specialty pour-over coffee requires absolute repeatability across three core variables: brew water temperature, water-to-coffee ratio, and flow rate. Boiling tap water at 100�C scorches delicate light-roast notes, extracting bitter tannins.</p>
-          <p>Smart variable-temperature gooseneck kettles maintain water exactly between 90�C and 94�C with �1�C PID precision. Paired with a 0.1g high-precision digital scale with built-in auto-timer, you can execute flawless 4:6 extraction methods and V60 brews with effortless consistency.</p>
+          <p>Specialty pour-over coffee requires absolute repeatability across three core variables: brew water temperature, water-to-coffee ratio, and flow rate. Boiling tap water at 100°C scorches delicate light-roast notes, extracting bitter tannins.</p>
+          <p>Smart variable-temperature gooseneck kettles maintain water exactly between 90°C and 94°C with ±1°C PID precision. Paired with a 0.1g high-precision digital scale with built-in auto-timer, you can execute flawless 4:6 extraction methods and V60 brews with effortless consistency.</p>
           <h3>Essential Pour-Over Gear Checklist</h3>
           <ul>
             <li><strong>Counterbalanced Ergonomic Gooseneck:</strong> Allows steady 3ml/sec vertical laminar water flow without hand fatigue.</li>
@@ -1166,7 +1204,7 @@ footer.ergo-footer {
   <header class="ergo-header">
     <div class="container ergo-nav">
       <a href="../index.html" class="brand-mark">
-        <div class="brand-logo-icon">G</div>
+        <div class="brand-logo-icon">☕</div>
         <span>BrewTech SG</span>
       </a>
       <nav class="nav-menu">

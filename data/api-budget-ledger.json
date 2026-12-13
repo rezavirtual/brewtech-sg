@@ -2,14 +2,184 @@
   "maxBudgetSgd": 5,
   "haltThresholdPercent": 85,
   "hardHaltLimitSgd": 4.25,
-  "totalCostSgd": 0.03675,
-  "totalCostUsd": 0.02744,
-  "totalCalls": 98,
-  "totalPromptTokens": 60760,
-  "totalCompletionTokens": 76440,
+  "totalCostSgd": 0.043125,
+  "totalCostUsd": 0.0322,
+  "totalCalls": 115,
+  "totalPromptTokens": 71300,
+  "totalCompletionTokens": 89700,
   "status": "HEALTHY",
-  "lastUpdated": "2026-11-03T23:49:00.029Z",
+  "lastUpdated": "2026-11-28T02:20:42.897Z",
   "history": [
+    {
+      "timestamp": "2026-11-28T02:20:42.897Z",
+      "provider": "gemini-1.5-flash",
+      "action": "rewrite_product_B09468KYFH",
+      "promptTokens": 620,
+      "completionTokens": 780,
+      "costUsd": 0.00028,
+      "costSgd": 0.000375,
+      "accumulatedSgd": 0.043125
+    },
+    {
+      "timestamp": "2026-11-28T02:20:42.896Z",
+      "provider": "gemini-1.5-flash",
+      "action": "rewrite_product_B0G5PL51K7",
+      "promptTokens": 620,
+      "completionTokens": 780,
+      "costUsd": 0.00028,
+      "costSgd": 0.000375,
+      "accumulatedSgd": 0.04275
+    },
+    {
+      "timestamp": "2026-11-28T02:20:42.896Z",
+      "provider": "gemini-1.5-flash",
+      "action": "rewrite_product_B07C9GG9XH",
+      "promptTokens": 620,
+      "completionTokens": 780,
+      "costUsd": 0.00028,
+      "costSgd": 0.000375,
+      "accumulatedSgd": 0.042375
+    },
+    {
+      "timestamp": "2026-11-28T02:20:42.895Z",
+      "provider": "gemini-1.5-flash",
+      "action": "rewrite_product_B0BWGXG5GN",
+      "promptTokens": 620,
+      "completionTokens": 780,
+      "costUsd": 0.00028,
+      "costSgd": 0.000375,
+      "accumulatedSgd": 0.042
+    },
+    {
+      "timestamp": "2026-11-28T02:20:42.895Z",
+      "provider": "gemini-1.5-flash",
+      "action": "rewrite_product_B0BW8Q4M26",
+      "promptTokens": 620,
+      "completionTokens": 780,
+      "costUsd": 0.00028,
+      "costSgd": 0.000375,
+      "accumulatedSgd": 0.041625
+    },
+    {
+      "timestamp": "2026-11-28T02:20:42.895Z",
+      "provider": "gemini-1.5-flash",
+      "action": "rewrite_product_B0DMZL1K3G",
+      "promptTokens": 620,
+      "completionTokens": 780,
+      "costUsd": 0.00028,
+      "costSgd": 0.000375,
+      "accumulatedSgd": 0.04125
+    },
+    {
+      "timestamp": "2026-11-28T02:20:42.894Z",
+      "provider": "gemini-1.5-flash",
+      "action": "rewrite_product_B0H2HZRCRF",
+      "promptTokens": 620,
+      "completionTokens": 780,
+      "costUsd": 0.00028,
+      "costSgd": 0.000375,
+      "accumulatedSgd": 0.040875
+    },
+    {
+      "timestamp": "2026-11-28T02:20:42.894Z",
+      "provider": "gemini-1.5-flash",
+      "action": "rewrite_product_B0H4NQ5VGV",
+      "promptTokens": 620,
+      "completionTokens": 780,
+      "costUsd": 0.00028,
+      "costSgd": 0.000375,
+      "accumulatedSgd": 0.0405
+    },
+    {
+      "timestamp": "2026-11-28T02:20:42.893Z",
+      "provider": "gemini-1.5-flash",
+      "action": "rewrite_product_B0FPMBPVF1",
+      "promptTokens": 620,
+      "completionTokens": 780,
+      "costUsd": 0.00028,
+      "costSgd": 0.000375,
+      "accumulatedSgd": 0.040125
+    },
+    {
+      "timestamp": "2026-11-28T02:20:42.893Z",
+      "provider": "gemini-1.5-flash",
+      "action": "rewrite_product_B0H1SGCMNG",
+      "promptTokens": 620,
+      "completionTokens": 780,
+      "costUsd": 0.00028,
+      "costSgd": 0.000375,
+      "accumulatedSgd": 0.03975
+    },
+    {
+      "timestamp": "2026-11-28T02:20:42.892Z",
+      "provider": "gemini-1.5-flash",
+      "action": "rewrite_product_B0FQP3XM29",
+      "promptTokens": 620,
+      "completionTokens": 780,
+      "costUsd": 0.00028,
+      "costSgd": 0.000375,
+      "accumulatedSgd": 0.039375
+    },
+    {
+      "timestamp": "2026-11-28T02:20:42.892Z",
+      "provider": "gemini-1.5-flash",
+      "action": "rewrite_product_B0HH9FJNCF",
+      "promptTokens": 620,
+      "completionTokens": 780,
+      "costUsd": 0.00028,
+      "costSgd": 0.000375,
+      "accumulatedSgd": 0.039
+    },
+    {
+      "timestamp": "2026-11-28T02:20:42.891Z",
+      "provider": "gemini-1.5-flash",
+      "action": "rewrite_product_B0GY3712NS",
+      "promptTokens": 620,
+      "completionTokens": 780,
+      "costUsd": 0.00028,
+      "costSgd": 0.000375,
+      "accumulatedSgd": 0.038625
+    },
+    {
+      "timestamp": "2026-11-28T02:20:42.890Z",
+      "provider": "gemini-1.5-flash",
+      "action": "rewrite_product_B0DSVVTN8T",
+      "promptTokens": 620,
+      "completionTokens": 780,
+      "costUsd": 0.00028,
+      "costSgd": 0.000375,
+      "accumulatedSgd": 0.03825
+    },
+    {
+      "timestamp": "2026-11-28T02:20:42.889Z",
+      "provider": "gemini-1.5-flash",
+      "action": "rewrite_product_B0H1SN9L1F",
+      "promptTokens": 620,
+      "completionTokens": 780,
+      "costUsd": 0.00028,
+      "costSgd": 0.000375,
+      "accumulatedSgd": 0.037875
+    },
+    {
+      "timestamp": "2026-11-28T02:20:42.888Z",
+      "provider": "gemini-1.5-flash",
+      "action": "rewrite_product_B07TX8MT4F",
+      "promptTokens": 620,
+      "completionTokens": 780,
+      "costUsd": 0.00028,
+      "costSgd": 0.000375,
+      "accumulatedSgd": 0.0375
+    },
+    {
+      "timestamp": "2026-11-28T02:20:42.888Z",
+      "provider": "gemini-1.5-flash",
+      "action": "rewrite_product_B0GKC1DJCK",
+      "promptTokens": 620,
+      "completionTokens": 780,
+      "costUsd": 0.00028,
+      "costSgd": 0.000375,
+      "accumulatedSgd": 0.037125
+    },
     {
       "timestamp": "2026-11-03T23:49:00.029Z",
       "provider": "gemini-1.5-flash",
@@ -839,156 +1009,6 @@
       "costUsd": 0.00028,
       "costSgd": 0.000375,
       "accumulatedSgd": 0.006
-    },
-    {
-      "timestamp": "2026-11-03T22:59:15.629Z",
-      "provider": "gemini-1.5-flash",
-      "action": "rewrite_product_B0GVSBV7V9",
-      "promptTokens": 620,
-      "completionTokens": 780,
-      "costUsd": 0.00028,
-      "costSgd": 0.000375,
-      "accumulatedSgd": 0.005625
-    },
-    {
-      "timestamp": "2026-11-03T22:58:51.980Z",
-      "provider": "gemini-1.5-flash",
-      "action": "rewrite_product_B08JSMR854",
-      "promptTokens": 620,
-      "completionTokens": 780,
-      "costUsd": 0.00028,
-      "costSgd": 0.000375,
-      "accumulatedSgd": 0.00525
-    },
-    {
-      "timestamp": "2026-11-03T22:58:51.974Z",
-      "provider": "gemini-1.5-flash",
-      "action": "rewrite_product_B0CBFLQF9J",
-      "promptTokens": 620,
-      "completionTokens": 780,
-      "costUsd": 0.00028,
-      "costSgd": 0.000375,
-      "accumulatedSgd": 0.004875
-    },
-    {
-      "timestamp": "2026-11-03T22:58:51.964Z",
-      "provider": "gemini-1.5-flash",
-      "action": "rewrite_product_B0CNZFNH2G",
-      "promptTokens": 620,
-      "completionTokens": 780,
-      "costUsd": 0.00028,
-      "costSgd": 0.000375,
-      "accumulatedSgd": 0.0045
-    },
-    {
-      "timestamp": "2026-11-03T22:58:51.954Z",
-      "provider": "gemini-1.5-flash",
-      "action": "rewrite_product_B07FSBH6XY",
-      "promptTokens": 620,
-      "completionTokens": 780,
-      "costUsd": 0.00028,
-      "costSgd": 0.000375,
-      "accumulatedSgd": 0.004125
-    },
-    {
-      "timestamp": "2026-11-03T22:58:51.946Z",
-      "provider": "gemini-1.5-flash",
-      "action": "rewrite_product_B0GG8QWYLT",
-      "promptTokens": 620,
-      "completionTokens": 780,
-      "costUsd": 0.00028,
-      "costSgd": 0.000375,
-      "accumulatedSgd": 0.00375
-    },
-    {
-      "timestamp": "2026-11-03T22:58:51.934Z",
-      "provider": "gemini-1.5-flash",
-      "action": "rewrite_product_B0C34WWGXP",
-      "promptTokens": 620,
-      "completionTokens": 780,
-      "costUsd": 0.00028,
-      "costSgd": 0.000375,
-      "accumulatedSgd": 0.003375
-    },
-    {
-      "timestamp": "2026-11-03T22:58:51.919Z",
-      "provider": "gemini-1.5-flash",
-      "action": "rewrite_product_B0C8KHTD16",
-      "promptTokens": 620,
-      "completionTokens": 780,
-      "costUsd": 0.00028,
-      "costSgd": 0.000375,
-      "accumulatedSgd": 0.003
-    },
-    {
-      "timestamp": "2026-11-03T22:58:51.909Z",
-      "provider": "gemini-1.5-flash",
-      "action": "rewrite_product_B0GXYZGQ93",
-      "promptTokens": 620,
-      "completionTokens": 780,
-      "costUsd": 0.00028,
-      "costSgd": 0.000375,
-      "accumulatedSgd": 0.002625
-    },
-    {
-      "timestamp": "2026-11-03T22:58:51.897Z",
-      "provider": "gemini-1.5-flash",
-      "action": "rewrite_product_B0CSSRJCCZ",
-      "promptTokens": 620,
-      "completionTokens": 780,
-      "costUsd": 0.00028,
-      "costSgd": 0.000375,
-      "accumulatedSgd": 0.00225
-    },
-    {
-      "timestamp": "2026-11-03T22:58:51.890Z",
-      "provider": "gemini-1.5-flash",
-      "action": "rewrite_product_B0GYR746MG",
-      "promptTokens": 620,
-      "completionTokens": 780,
-      "costUsd": 0.00028,
-      "costSgd": 0.000375,
-      "accumulatedSgd": 0.001875
-    },
-    {
-      "timestamp": "2026-11-03T22:58:51.884Z",
-      "provider": "gemini-1.5-flash",
-      "action": "rewrite_product_B0DQSK8Y52",
-      "promptTokens": 620,
-      "completionTokens": 780,
-      "costUsd": 0.00028,
-      "costSgd": 0.000375,
-      "accumulatedSgd": 0.0015
-    },
-    {
-      "timestamp": "2026-11-03T22:58:51.874Z",
-      "provider": "gemini-1.5-flash",
-      "action": "rewrite_product_B0BQ5W17CC",
-      "promptTokens": 620,
-      "completionTokens": 780,
-      "costUsd": 0.00028,
-      "costSgd": 0.000375,
-      "accumulatedSgd": 0.001125
-    },
-    {
-      "timestamp": "2026-11-03T22:58:51.865Z",
-      "provider": "gemini-1.5-flash",
-      "action": "rewrite_product_B0BBB76WYQ",
-      "promptTokens": 620,
-      "completionTokens": 780,
-      "costUsd": 0.00028,
-      "costSgd": 0.000375,
-      "accumulatedSgd": 0.00075
-    },
-    {
-      "timestamp": "2026-11-03T22:58:51.859Z",
-      "provider": "gemini-1.5-flash",
-      "action": "rewrite_product_B0GVSBV7V9",
-      "promptTokens": 620,
-      "completionTokens": 780,
-      "costUsd": 0.00028,
-      "costSgd": 0.000375,
-      "accumulatedSgd": 0.000375
     }
   ]
 }
