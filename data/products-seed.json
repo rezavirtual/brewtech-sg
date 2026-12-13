@@ -6,7 +6,7 @@
     "brand": "Nespresso",
     "category": "Espresso & Capsule Machines",
     "categorySlug": "espresso-machines",
-    "priceSgd": 336.95,
+    "priceSgd": 239.89,
     "originalPriceSgd": 399,
     "commissionRate": 0.1,
     "rating": 4.8,
@@ -33,9 +33,9 @@
     ],
     "rawDescription": "The Nespresso Vertuo Next Deluxe brings authentic barista-quality espresso, double espresso, and long black coffee to Singapore homes with 1-touch Centrifusion brewing.",
     "affiliateUrl": "https://www.amazon.sg/dp/B0GKC1DJCK/?tag=pettechsg-22&linkCode=ogi&th=1&psc=1",
-    "commissionPerSaleSgd": 33.7,
+    "commissionPerSaleSgd": 23.99,
     "effectiveCv": 0.045,
-    "expectedYieldPer100Clicks": 151.65,
+    "expectedYieldPer100Clicks": 107.96,
     "inStock": true
   },
   {
@@ -45,7 +45,7 @@
     "brand": "De'Longhi",
     "category": "Espresso & Capsule Machines",
     "categorySlug": "espresso-machines",
-    "priceSgd": 480,
+    "priceSgd": 360.14,
     "originalPriceSgd": 549,
     "commissionRate": 0.1,
     "rating": 4.7,
@@ -72,9 +72,9 @@
     ],
     "rawDescription": "De'Longhi Lattissima One is the ultimate compact milk-and-coffee machine for Singapore apartments, crafting rich cappuccinos and lattes with zero milk waste.",
     "affiliateUrl": "https://www.amazon.sg/dp/B07TX8MT4F/?tag=pettechsg-22&linkCode=ogi&th=1&psc=1",
-    "commissionPerSaleSgd": 48,
+    "commissionPerSaleSgd": 36.01,
     "effectiveCv": 0.04,
-    "expectedYieldPer100Clicks": 192,
+    "expectedYieldPer100Clicks": 144.04,
     "inStock": true
   },
   {
