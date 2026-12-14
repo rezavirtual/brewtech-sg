@@ -1,13 +1,37 @@
 {
-  "auditDate": "2026-11-04T02:01:58.934Z",
+  "auditDate": "2026-12-14T03:36:24.838Z",
   "storeName": "BrewTech-SG",
-  "catalogSize": 14,
-  "passedCount": 14,
+  "catalogSize": 17,
+  "passedCount": 17,
   "brokenLinks": 0,
   "missingImages": 0,
   "badTags": 0,
   "passRate": "100.0%",
   "items": [
+    {
+      "asin": "B0GKC1DJCK",
+      "title": "Nespresso Vertuo Next Deluxe Coffee & Espresso Machine (Creamy White)",
+      "priceSgd": 239.89,
+      "linkOk": true,
+      "tagOk": true,
+      "imgExists": true
+    },
+    {
+      "asin": "B07TX8MT4F",
+      "title": "De'Longhi Nespresso Lattissima One – Capsule Coffee Maker with Automatic Milk System",
+      "priceSgd": 360.14,
+      "linkOk": true,
+      "tagOk": true,
+      "imgExists": true
+    },
+    {
+      "asin": "B0H1SN9L1F",
+      "title": "20-Bar Stainless Espresso Coffee Machine with Commercial Milk Steam Wand",
+      "priceSgd": 171.22,
+      "linkOk": true,
+      "tagOk": true,
+      "imgExists": true
+    },
     {
       "asin": "B0DSVVTN8T",
       "title": "Fully Automatic 20-Bar Professional Espresso Machine with Microfoam Milk Wand",
